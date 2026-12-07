@@ -9,3 +9,5 @@ id,tanggal,strategi,skor,aset,aksi,harga,diambil,waktu_jawab
 20261113-BTC-MA200,2026-11-13,Rata-rata 200 hari,100,BTC,JUAL,71460.0,,
 20261114-NAYZ-GANTI,2026-11-14,Ganti pengendali,49,NAYZ,INFO,,,
 20261201-BUAT-IPO,2026-12-01,IPO jual hari pertama,100,BUAT,PESAN,168.0,,
+20261207-BTC-RSI5,2026-12-07,Cicil 5× RSI mingguan,87,BTC,BELI 1/5,46428.74,,
+20261207-ETH-RSI5,2026-12-07,Cicil 5× RSI mingguan,87,ETH,BELI 1/5,1431.96,,
