@@ -21,3 +21,5 @@ id,tanggal,strategi,skor,aset,aksi,harga,diambil,waktu_jawab
 20261223-MLPL-GANTI,2026-12-23,Ganti pengendali,49,MLPL,INFO,,,
 20261223-ANDI-GANTI,2026-12-23,Ganti pengendali,49,ANDI,INFO,,,
 20261224-YOII-GANTI,2026-12-24,Ganti pengendali,49,YOII,INFO,,,
+20261226-ETH-TS10,2026-12-26,Trailing stop 10%,100,ETH,BELI,1589.23,,
+20261226-ETH-TS5,2026-12-26,Trailing stop 5%,100,ETH,BELI,1589.23,,
