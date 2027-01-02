@@ -27,3 +27,4 @@ id,tanggal,strategi,skor,aset,aksi,harga,diambil,waktu_jawab
 20261230-DEWI-GANTI,2026-12-30,Ganti pengendali,49,DEWI,INFO,,,
 20261231-BTC-TS10,2026-12-31,Trailing stop 10%,100,BTC,BELI,49999.98,,
 20261231-BTC-TS5,2026-12-31,Trailing stop 5%,100,BTC,BELI,49999.98,,
+20270102-BTC-TS5,2027-01-02,Trailing stop 5%,100,BTC,JUAL,47381.01,,
